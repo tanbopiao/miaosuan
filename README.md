@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/miaosuan -->
 # 庙算 miaosuan
 
 纯标准库单文件的项目估时透镜：PERT 三点估算、COCOMO II 规模估算、Sprint 速率预测、关键路径 CPM、种子化蒙特卡洛排期模拟——开工之前先庙算，战不胜不出兵。
