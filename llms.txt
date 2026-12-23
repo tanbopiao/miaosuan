@@ -1,0 +1,13 @@
+# miaosuan
+
+> 庙算 miaosuan——夫未战而庙算胜者，得算多也。灵感上游 KyaniteLabs/Epoch（Apache-2.0），复刻其估时层五工具支柱，代码从零实现无血缘。
+
+## 产品
+
+- miaosuan: 纯标准库单文件项目估时透镜：PERT 三点估算、COCOMO II 规模估算、Sprint 速率预测、关键路径 CPM、种子化蒙特卡洛排期模拟，CLI 与 MCP stdio 双形态。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现

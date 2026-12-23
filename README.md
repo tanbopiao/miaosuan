@@ -42,6 +42,15 @@ MCP stdio 服务（五工具，`miaosuan_` 前缀）：
 
 工具：`miaosuan_pert` / `miaosuan_cocomo` / `miaosuan_sprint` / `miaosuan_critical_path` / `miaosuan_monte_carlo`。
 
+## Agent 一键接入
+
+```bash
+pip install miaosuan
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## 自测与性能
 
 - 红蓝自攻 56/56 全绿（正例、退化三点、非法输入拒绝、环依赖、重复任务、确定性复现、目标命中概率、直方分箱、MCP 往返含 unknown method 与 parse error、CLI 冒烟）。
